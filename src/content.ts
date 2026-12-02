@@ -2,9 +2,9 @@ export type Language = 'es' | 'en'
 
 export const policy = {
   brand: 'GuineaDev',
-  legalName: '[NOMBRE O RAZÓN SOCIAL PENDIENTE]',
-  address: '[DOMICILIO DE CONTACTO PENDIENTE]',
-  privacyEmail: '[CORREO DE PRIVACIDAD PENDIENTE]',
+  legalName: 'Gerardo de las Cuevas Peña',
+  address: 'Rancho Plan de Guinea, Municipio de Hueytamalco, Puebla, México',
+  privacyEmail: 'gerardodelascuevasp@gmail.com',
   version: '1.0',
 }
 
@@ -54,7 +54,7 @@ const es = {
     eyebrow: 'Quién trata tus datos', title: 'El rol depende de tu relación con el servicio.',
     responsibleTitle: 'GuineaDev como responsable',
     responsibleBefore: 'Para datos que recibimos directamente al gestionar cuentas, soporte, seguridad, contratación y comunicaciones del servicio, el responsable es',
-    responsibleAfter: 'que opera bajo la marca GuineaDev, con domicilio en',
+    responsibleAfter: 'persona física con actividad empresarial que opera bajo la marca GuineaDev, con domicilio en',
     processorTitle: 'GuineaDev como encargado',
     processor: 'Cuando un negocio cliente captura información de sus empleados, clientes, proveedores u operaciones, ese negocio determina el uso de los datos. GuineaDev los procesa por cuenta suya para prestar la plataforma.',
     note: 'Si utilizas BusinessControl por invitación de una empresa, consulta también el aviso de privacidad de esa empresa. Algunas solicitudes deberán ser atendidas directamente por su administrador.',
@@ -133,7 +133,7 @@ const es = {
     eyebrow: 'Contacto', title: 'Hablemos de privacidad.',
     intro: 'Para dudas, solicitudes ARCO, eliminación de cuenta o reportes de privacidad:',
     responsible: 'Responsable', address: 'Domicilio', updated: 'Última actualización',
-    brandLine: 'bajo la marca GuineaDev',
+    brandLine: 'persona física con actividad empresarial, bajo la marca GuineaDev',
   },
 }
 
@@ -183,7 +183,7 @@ const en: typeof es = {
     eyebrow: 'Who processes your data', title: 'Our role depends on your relationship with the service.',
     responsibleTitle: 'GuineaDev as data controller',
     responsibleBefore: 'For data we receive directly when managing accounts, support, security, contracting, and service communications, the data controller is',
-    responsibleAfter: 'operating under the GuineaDev brand, with an address at',
+    responsibleAfter: 'an individual carrying on business activities under the GuineaDev brand, with an address at',
     processorTitle: 'GuineaDev as data processor',
     processor: 'When a customer business enters information about its employees, customers, suppliers, or operations, that business determines how the data is used. GuineaDev processes it on the business’s behalf to provide the platform.',
     note: 'If you use BusinessControl through an invitation from a company, please also review that company’s privacy notice. Some requests must be handled directly by its administrator.',
@@ -262,7 +262,7 @@ const en: typeof es = {
     eyebrow: 'Contact', title: 'Let’s talk about privacy.',
     intro: 'For questions, ARCO requests, account deletion, or privacy reports:',
     responsible: 'Data controller', address: 'Address', updated: 'Last updated',
-    brandLine: 'under the GuineaDev brand',
+    brandLine: 'an individual carrying on business activities under the GuineaDev brand',
   },
 }
 

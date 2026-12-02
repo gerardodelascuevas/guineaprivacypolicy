@@ -2,9 +2,9 @@
 
 Sitio bilingüe para la política marco de BusinessControl y futuras aplicaciones empresariales de GuineaDev.
 
-## Antes de publicar
+## Datos del responsable
 
-Completar en src/App.tsx las propiedades legalName, address y privacyEmail del objeto policy. Los tres datos son obligatorios para que el aviso identifique al responsable y permita ejercer derechos ARCO.
+Los datos legales, domicilio y correo de privacidad se encuentran centralizados en el objeto policy de src/content.ts.
 
 Si una nueva aplicación recopila datos o tiene finalidades diferentes a las descritas, debe añadir un aviso complementario y enlazar esta política.
 
