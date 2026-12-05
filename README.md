@@ -1,6 +1,6 @@
 # Política de Privacidad de GuineaDev
 
-Sitio bilingüe para la política marco de BusinessControl y futuras aplicaciones empresariales de GuineaDev.
+Sitio bilingüe para la política marco de BusinessControl, CattleMarket Mobile —incluidas sus versiones de prueba—, Bookit Mobile y futuras aplicaciones empresariales de GuineaDev.
 
 ## Datos del responsable
 

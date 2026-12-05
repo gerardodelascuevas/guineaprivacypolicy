@@ -5,14 +5,14 @@ export const policy = {
   legalName: 'Gerardo de las Cuevas Peña',
   address: 'Rancho Plan de Guinea, Municipio de Hueytamalco, Puebla, México',
   privacyEmail: 'gerardodelascuevasp@gmail.com',
-  version: '1.0',
+  version: '1.2',
 }
 
 const es = {
   localeName: 'Español',
   htmlTitle: 'Política de Privacidad | GuineaDev',
-  metaDescription: 'Política de privacidad de BusinessControl y las aplicaciones empresariales de GuineaDev.',
-  updated: '1 de diciembre de 2026',
+  metaDescription: 'Política de privacidad de BusinessControl, CattleMarket, Bookit y las aplicaciones empresariales de GuineaDev.',
+  updated: '4 de diciembre de 2026',
   ui: {
     skip: 'Saltar al contenido', home: 'GuineaDev, inicio', version: 'Versión',
     print: 'Imprimir', contents: 'Contenido', language: 'Seleccionar idioma',
@@ -39,15 +39,15 @@ const es = {
   summary: {
     eyebrow: 'En breve', title: 'Lo esencial, sin letra pequeña.',
     cards: [
-      ['Datos de negocio', 'Procesamos la información necesaria para ventas, inventario, compras, caja y reportes.'],
+      ['Datos de negocio', 'Procesamos la información necesaria para la operación comercial, los inventarios ganaderos y las reservaciones de alojamiento.'],
       ['Sin publicidad', 'No comercializamos información personal ni construimos perfiles publicitarios.'],
       ['Derechos vigentes', 'Puedes solicitar acceso, corrección, cancelación u oposición al tratamiento.'],
     ],
   },
   scope: {
     eyebrow: 'Alcance', title: 'Una política para el ecosistema GuineaDev.',
-    body: 'Esta Política de Privacidad aplica a BusinessControl en sus versiones móvil, web y de escritorio, así como a futuras aplicaciones empresariales publicadas por GuineaDev que hagan referencia expresa a este documento.',
-    products: ['BusinessControl Mobile', 'BusinessControl Web', 'BusinessControl Desktop', 'Futuras apps empresariales*'],
+    body: 'Esta Política de Privacidad aplica a BusinessControl en sus versiones móvil, web y de escritorio, a CattleMarket Mobile —incluidas sus versiones de prueba— y a Bookit Mobile, así como a futuras aplicaciones empresariales publicadas por GuineaDev que hagan referencia expresa a este documento.',
+    products: ['BusinessControl Mobile', 'BusinessControl Web', 'BusinessControl Desktop', 'CattleMarket Mobile (incluidas versiones de prueba)', 'Bookit Mobile', 'Futuras apps empresariales*'],
     note: '* Si una aplicación incorpora categorías de datos o finalidades distintas, publicaremos un aviso complementario dentro de esa aplicación. Ese aviso y esta política se interpretarán conjuntamente.',
   },
   roles: {
@@ -57,13 +57,17 @@ const es = {
     responsibleAfter: 'persona física con actividad empresarial que opera bajo la marca GuineaDev, con domicilio en',
     processorTitle: 'GuineaDev como encargado',
     processor: 'Cuando un negocio cliente captura información de sus empleados, clientes, proveedores u operaciones, ese negocio determina el uso de los datos. GuineaDev los procesa por cuenta suya para prestar la plataforma.',
-    note: 'Si utilizas BusinessControl por invitación de una empresa, consulta también el aviso de privacidad de esa empresa. Algunas solicitudes deberán ser atendidas directamente por su administrador.',
+    note: 'Si utilizas BusinessControl, CattleMarket o Bookit por invitación de una empresa u organización, consulta también el aviso de privacidad de esa organización. Algunas solicitudes deberán ser atendidas directamente por su administrador.',
   },
   data: {
     eyebrow: 'Datos que tratamos', title: 'Recopilamos únicamente lo necesario para prestar el servicio.',
     categories: [
       ['Cuenta e identidad', 'Nombre, correo electrónico, identificador de usuario, empresa, sucursal, rol y credenciales de sesión.'],
       ['Operación comercial', 'Productos, inventarios, precios, tickets, compras, créditos, movimientos de caja, gastos, notas y reportes.'],
+      ['Operación ganadera', 'Identificadores internos y ganaderos (como SIINIGA), nombre, sexo, fecha de nacimiento, raza, ubicación declarada del animal, estatus, peso al nacer, parentesco, partos, métodos reproductivos, bajas, causas, notas e historial operativo.'],
+      ['Fotografías de animales', 'Imágenes que el usuario decide tomar con la cámara o seleccionar de la galería para asociarlas al inventario ganadero. CattleMarket no solicita acceso a la ubicación del dispositivo.'],
+      ['Operación hotelera', 'Datos del establecimiento, zona horaria, moneda, tipos y unidades de alojamiento, capacidad, descripciones, tarifas, disponibilidad, periodos bloqueados, motivos y estatus de publicación o renta.'],
+      ['Huéspedes y reservaciones', 'Nombre, correo electrónico y, cuando esté disponible, teléfono del huésped; fechas de llegada y salida, número de huéspedes, alojamiento asignado, origen y referencia de la reserva, tarifa, total, moneda, estatus e historial de creación, modificación o cancelación, incluidos el operador, la fecha y el motivo del cambio.'],
       ['Contactos del negocio', 'Nombres y datos de contacto de clientes y proveedores cuando la organización usuaria decide registrarlos.'],
       ['Pagos y finanzas', 'Importes, saldos, referencias y método de pago. No solicitamos ni almacenamos el número completo de una tarjeta bancaria.'],
       ['Soporte y comunicaciones', 'Mensajes, archivos o datos de contacto que compartas al pedir asistencia o reportar un problema.'],
@@ -77,6 +81,8 @@ const es = {
     items: [
       'Autenticar usuarios, mantener sesiones y aplicar permisos por rol y sucursal.',
       'Registrar y sincronizar ventas, inventarios, compras, créditos, caja y reportes.',
+      'Registrar, consultar y sincronizar inventarios ganaderos, partos, bajas y fotografías de animales, incluso cuando el dispositivo trabaja temporalmente sin conexión.',
+      'Gestionar establecimientos, permisos de operadores, alojamientos, tarifas, disponibilidad, bloqueos, reservaciones de huéspedes y su historial de cambios.',
       'Prestar soporte, diagnosticar errores y mantener la continuidad del servicio.',
       'Proteger cuentas, prevenir accesos indebidos y conservar evidencias de seguridad.',
       'Administrar la relación comercial, facturación y cumplimiento de obligaciones legales.',
@@ -115,11 +121,11 @@ const es = {
   },
   accounts: {
     eyebrow: 'Cuentas y eliminación', title: 'La organización administra sus accesos.',
-    firstBefore: 'Las cuentas de BusinessControl son creadas o autorizadas por la organización contratante. Puedes pedir a su administrador que corrija, desactive o elimine tu acceso. También puedes solicitarlo fuera de la aplicación escribiendo a',
+    firstBefore: 'Las cuentas de BusinessControl, CattleMarket y Bookit son creadas o autorizadas por la organización contratante. Puedes pedir a su administrador que corrija, desactive o elimine tu acceso. También puedes solicitarlo fuera de la aplicación escribiendo a',
     firstAfter: '.',
     retention: 'Eliminar una cuenta puede no borrar inmediatamente los registros comerciales asociados, porque pertenecen a la contabilidad u operación de la organización y pueden estar sujetos a obligaciones de conservación. En ese caso se desasociará o bloqueará la información cuando sea viable y se explicará el motivo de cualquier conservación.',
     localTitle: 'Almacenamiento local',
-    localBody: 'Las aplicaciones pueden guardar de forma local una sesión de acceso y preferencias necesarias para funcionar. Este sitio informativo no utiliza publicidad ni cookies de seguimiento.',
+    localBody: 'Las aplicaciones pueden guardar de forma local una sesión de acceso y preferencias necesarias para funcionar. CattleMarket también conserva en el dispositivo una copia del inventario ganadero, partos, bajas, fotografías seleccionadas y operaciones pendientes para permitir el trabajo sin conexión y sincronizarlos posteriormente con el servicio; su token de sesión se guarda mediante el almacenamiento seguro del sistema operativo. Bookit guarda la dirección del servidor, el usuario y la contraseña en el almacenamiento seguro del sistema para restaurar la sesión; la cookie y el token de seguridad CSRF se mantienen temporalmente en memoria, y los datos operativos se consultan al servidor sin crear una base de datos local. En la versión analizada, Bookit no solicita acceso a cámara, fotografías, ubicación, contactos ni calendario. Este sitio informativo no utiliza publicidad ni cookies de seguimiento.',
   },
   minors: {
     eyebrow: 'Menores de edad', title: 'Servicios diseñados para negocios.',
@@ -140,8 +146,8 @@ const es = {
 const en: typeof es = {
   localeName: 'English',
   htmlTitle: 'Privacy Policy | GuineaDev',
-  metaDescription: 'Privacy policy for BusinessControl and GuineaDev business applications.',
-  updated: 'December 1, 2026',
+  metaDescription: 'Privacy policy for BusinessControl, CattleMarket, Bookit, and GuineaDev business applications.',
+  updated: 'December 4, 2026',
   ui: {
     skip: 'Skip to content', home: 'GuineaDev, home', version: 'Version',
     print: 'Print', contents: 'Contents', language: 'Select language',
@@ -168,15 +174,15 @@ const en: typeof es = {
   summary: {
     eyebrow: 'In brief', title: 'The essentials, in plain language.',
     cards: [
-      ['Business data', 'We process the information needed for sales, inventory, purchases, cash management, and reports.'],
+      ['Business data', 'We process the information needed for commercial operations, livestock inventories, and accommodation bookings.'],
       ['No advertising', 'We do not sell personal information or build advertising profiles.'],
       ['Rights protected', 'You may request access, correction, cancellation, or objection to processing.'],
     ],
   },
   scope: {
     eyebrow: 'Scope', title: 'One policy for the GuineaDev ecosystem.',
-    body: 'This Privacy Policy applies to the mobile, web, and desktop versions of BusinessControl, as well as future business applications published by GuineaDev that expressly refer to this document.',
-    products: ['BusinessControl Mobile', 'BusinessControl Web', 'BusinessControl Desktop', 'Future business apps*'],
+    body: 'This Privacy Policy applies to the mobile, web, and desktop versions of BusinessControl, to CattleMarket Mobile —including test versions— and to Bookit Mobile, as well as future business applications published by GuineaDev that expressly refer to this document.',
+    products: ['BusinessControl Mobile', 'BusinessControl Web', 'BusinessControl Desktop', 'CattleMarket Mobile (including test versions)', 'Bookit Mobile', 'Future business apps*'],
     note: '* If an application introduces different data categories or purposes, we will publish a supplemental notice within that application. That notice and this policy should be read together.',
   },
   roles: {
@@ -186,13 +192,17 @@ const en: typeof es = {
     responsibleAfter: 'an individual carrying on business activities under the GuineaDev brand, with an address at',
     processorTitle: 'GuineaDev as data processor',
     processor: 'When a customer business enters information about its employees, customers, suppliers, or operations, that business determines how the data is used. GuineaDev processes it on the business’s behalf to provide the platform.',
-    note: 'If you use BusinessControl through an invitation from a company, please also review that company’s privacy notice. Some requests must be handled directly by its administrator.',
+    note: 'If you use BusinessControl, CattleMarket, or Bookit through an invitation from a company or organization, please also review that organization’s privacy notice. Some requests must be handled directly by its administrator.',
   },
   data: {
     eyebrow: 'Data we process', title: 'We collect only what is needed to provide the service.',
     categories: [
       ['Account and identity', 'Name, email address, user identifier, company, branch, role, and session credentials.'],
       ['Business operations', 'Products, inventory, prices, tickets, purchases, credit transactions, cash movements, expenses, notes, and reports.'],
+      ['Livestock operations', 'Internal and livestock identifiers (such as SIINIGA), name, sex, date of birth, breed, user-provided animal location, status, birth weight, parentage, calvings, breeding methods, removals, reasons, notes, and operational history.'],
+      ['Animal photographs', 'Images the user chooses to take with the camera or select from the photo library and associate with livestock inventory. CattleMarket does not request access to the device’s location.'],
+      ['Hotel operations', 'Property information, time zone, currency, accommodation types and units, capacity, descriptions, rates, availability, blocked periods, reasons, and publication or rental status.'],
+      ['Guests and bookings', 'Guest name, email address and, when available, phone number; check-in and check-out dates, number of guests, assigned accommodation, booking source and reference, rate, total, currency, status, and creation, modification, or cancellation history, including the operator, date, and reason for the change.'],
       ['Business contacts', 'Names and contact details of customers and suppliers when the user organization chooses to record them.'],
       ['Payments and finances', 'Amounts, balances, references, and payment method. We do not request or store complete bank card numbers.'],
       ['Support and communications', 'Messages, files, or contact details you provide when requesting assistance or reporting a problem.'],
@@ -206,6 +216,8 @@ const en: typeof es = {
     items: [
       'Authenticate users, maintain sessions, and apply permissions by role and branch.',
       'Record and synchronize sales, inventory, purchases, credit, cash management, and reports.',
+      'Record, view, and synchronize livestock inventories, calvings, removals, and animal photographs, including while the device is temporarily offline.',
+      'Manage properties, operator permissions, accommodations, rates, availability, blocks, guest bookings, and their change history.',
       'Provide support, diagnose errors, and maintain service continuity.',
       'Protect accounts, prevent unauthorized access, and retain security evidence.',
       'Manage the commercial relationship, billing, and compliance with legal obligations.',
@@ -244,11 +256,11 @@ const en: typeof es = {
   },
   accounts: {
     eyebrow: 'Accounts and deletion', title: 'The organization manages access.',
-    firstBefore: 'BusinessControl accounts are created or authorized by the customer organization. You may ask its administrator to correct, deactivate, or delete your access. You may also submit a request outside the application by writing to',
+    firstBefore: 'BusinessControl, CattleMarket, and Bookit accounts are created or authorized by the customer organization. You may ask its administrator to correct, deactivate, or delete your access. You may also submit a request outside the application by writing to',
     firstAfter: '.',
     retention: 'Deleting an account may not immediately delete associated business records because they form part of the organization’s accounting or operations and may be subject to retention obligations. In that case, the information will be de-associated or blocked where feasible, and we will explain the reason for any continued retention.',
     localTitle: 'Local storage',
-    localBody: 'The applications may locally store an access session and preferences needed to function. This informational site does not use advertising or tracking cookies.',
+    localBody: 'The applications may locally store an access session and preferences needed to function. CattleMarket also stores a copy of livestock inventory, calvings, removals, selected photographs, and pending operations on the device so users can work offline and synchronize them later with the service; its session token is kept in the operating system’s secure storage. Bookit stores the server address, username, and password in the system’s secure storage to restore the session; its cookie and CSRF security token are held temporarily in memory, and operational data is retrieved from the server without creating a local database. In the version reviewed, Bookit does not request access to the camera, photographs, location, contacts, or calendar. This informational site does not use advertising or tracking cookies.',
   },
   minors: {
     eyebrow: 'Children', title: 'Services designed for businesses.',
